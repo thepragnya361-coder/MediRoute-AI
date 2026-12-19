@@ -221,3 +221,57 @@ Developed as an AI-powered emergency medical supply intelligence and disaster-re
 ---
 
 **MediRoute AI — Smarter Decisions. Faster Emergency Response.**
+## 📸 MediRoute AI – Project Screenshots
+
+The following screenshots demonstrate the different modules and features of the MediRoute AI platform.
+
+### Dashboard Overview
+![Dashboard Overview](dashboard_screenschots/dashboard_overview.png)
+
+### AI Cold Chain Monitoring System
+![AI Cold Chain Monitoring](dashboard_screenschots/AI_Cold%20chain_monitoring_System.png)
+
+### Cold Chain Alert Analysis
+![Cold Chain Alert Analysis](dashboard_screenschots/Coldchain_Alert_Analysis.png)
+
+### Dynamic Road Closure Simulator
+![Dynamic Road Closure Simulator](dashboard_screenschots/Dynamic_Road_Closer_Simulator.png)
+
+### Dynamic Road Closure Simulator – Additional View
+![Dynamic Road Closure Simulator 1](dashboard_screenschots/Dynamic_Road_Closer_SImulator1.png)
+
+### Emergency Response Overview
+![Emergency Response Overview](dashboard_screenschots/Emergency_Response_Overview.png)
+
+### Emergency Scenario Simulator
+![Emergency Scenario Simulator](dashboard_screenschots/Emergency_Scenario_Simulator.png)
+
+### Intelligence Supply Safety System
+![Intelligence Supply Safety System](dashboard_screenschots/Intelligence_Supply_Safety_System.png)
+
+### Judge-Controlled Medical Supply
+![Judge Controlled Medical Supply](dashboard_screenschots/Judge_Controlled_Medical_Supply.png)
+
+### Live Emergency Logistics App
+![Live Emergency Logistics App](dashboard_screenschots/Live_Emergency_Logistics_App.png)
+
+### Medical Storage Temperature Trends
+![Medical Storage Temperature Trends](dashboard_screenschots/Medical_Storage_Temperature_trends.png)
+
+### Readings Requiring Investigation
+![Readings Requiring Investigation](dashboard_screenschots/Reading_Requiring_Investigation.png)
+
+### Real-Time Emergency Center
+![Real-Time Emergency Center](dashboard_screenschots/Realtime_emergency_center.png)
+
+### Regional Analytics
+![Regional Analytics](dashboard_screenschots/Regional_Analytics.png)
+
+### Regional Analytics – Additional View
+![Regional Analytics 1](dashboard_screenschots/Regional_Analytics_1.png)
+
+### Supply Safety Action Report
+![Supply Safety Action Report](dashboard_screenschots/Supply_Safety_Action_Report.png)
+
+### System Information
+![System Information](dashboard_screenschots/System_Information.png)
